@@ -1,0 +1,140 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "dbf6f722-bac1-47f6-8fac-ebaf9d60eabc")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 92.71 53.34)
+		(size 36.83 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7679c546-354a-4e96-becc-da5366bcf4f7")
+		(property "Sheetname" "Display Board"
+			(at 92.71 52.6284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "display_board.kicad_sch"
+			(at 92.71 78.0546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "HK-3205D"
+				(path "/dbf6f722-bac1-47f6-8fac-ebaf9d60eabc"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 38.1 53.34)
+		(size 35.56 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a274e387-0e4d-4cf8-9219-84e12f7acf60")
+		(property "Sheetname" "Power Board"
+			(at 38.1 52.6284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_board.kicad_sch"
+			(at 38.1 78.0546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "HK-3205D"
+				(path "/dbf6f722-bac1-47f6-8fac-ebaf9d60eabc"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 149.86 53.34)
+		(size 38.1 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ce49407d-6fdb-4c06-8b6e-836821b541f6")
+		(property "Sheetname" "Button Board"
+			(at 149.86 52.6284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "button_board.kicad_sch"
+			(at 149.86 78.0546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "HK-3205D"
+				(path "/dbf6f722-bac1-47f6-8fac-ebaf9d60eabc"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
